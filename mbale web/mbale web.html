@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Premium maize flour production in Uganda - 10kg, 25kg, 50kg packages available. Quality grain milling services with outlets in Jinja, Iganga, and Kamuli."/>
+<meta name="keywords" content="maize flour, uganda, grain millers, mbale investments, maize products, flour supplier, jinja outlet, iganga outlet"/>
+<meta name="author" content="Mbale Investments Grain Millers Ltd"/>
+<title>Mbale Investments Grain Millers Ltd | Premium Maize Flour Uganda</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌽</text></svg>"/>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  html { scroll-behavior: smooth; }
+
+  .fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+  }
+
+  .fade.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Loading spinner */
+  .loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: #dc2626;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+  }
+
+  @keyframes rotation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* Mobile menu */
+  .mobile-menu {
+    transition: transform 0.3s ease;
+  }
+  .mobile-menu.hidden {
+    transform: translateX(-100%);
+  }
+
+  /* Image loading */
+  img {
+    transition: opacity 0.3s ease;
+  }
+  img.loading {
+    opacity: 0;
+  }
+  img.loaded {
+    opacity: 1;
+  }
+
+  /* Modal styles */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal.active {
+    display: flex;
+  }
+  .modal-content {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 400px;
+    width: 90%;
+  }
+
+  /* Logo styles */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .logo-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ef4444;
+  }
+  .logo-text {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ef4444;
+  }
+  @media (max-width: 768px) {
+    .logo-text {
+      font-size: 0.8rem;
+    }
+    .logo-img {
+      width: 35px;
+      height: 35px;
+    }
+  }
+
+  /* Outlet card styles */
+  .outlet-card {
+    transition: transform 0.3s ease;
+  }
+  .outlet-card:hover {
+    transform: translateY(-5px);
+  }
+</style>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 bg-slate-950/95 backdrop-blur-md z-50 border-b border-white/10">
+  <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+    <!-- Logo and Company Name -->
+    <a href="#" class="logo">
+      <div class="logo-container">
+        <img id="navLogo" src="https://i.postimg.cc/KYBNS9FX/Gemini-Generated-Image-zigf21zigf21zigf.png" alt="Mbale Investments Logo" class="logo-img">
+      </div>
+      <div class="logo-text hidden sm:block">
+        <span class="text-white text-sm md:text-base">Mbale Investments</span>
+        <br/>
+        <span class="text-xs md:text-sm">Grain Millers Ltd</span>
+      </div>
+      <div class="logo-text sm:hidden text-xs">
+        Mbale Grain Millers
+      </div>
+    </a>
+    
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="#home" class="hover:text-red-400 transition">Home</a>
+      <a href="#about" class="hover:text-red-400 transition">About</a>
+      <a href="#products" class="hover:text-red-400 transition">Products</a>
+      <a href="#outlets" class="hover:text-red-400 transition">Outlets</a>
+      <a href="#gallery" class="hover:text-red-400 transition">Gallery</a>
+      <a href="#contact" class="hover:text-red-400 transition">Contact</a>
+    </div>
+    
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+  </div>
+  
+  <!-- Mobile Menu Panel -->
+  <div id="mobileMenu" class="mobile-menu hidden md:hidden bg-slate-900 px-6 py-4 space-y-3">
+    <a href="#home" class="block py-2 hover:text-red-400 transition">Home</a>
+    <a href="#about" class="block py-2 hover:text-red-400 transition">About</a>
+    <a href="#products" class="block py-2 hover:text-red-400 transition">Products</a>
+    <a href="#outlets" class="block py-2 hover:text-red-400 transition">Outlets</a>
+    <a href="#gallery" class="block py-2 hover:text-red-400 transition">Gallery</a>
+    <a href="#contact" class="block py-2 hover:text-red-400 transition">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO with Maize Plantation Background -->
+<section id="home" class="h-screen flex items-center justify-center text-center relative bg-cover bg-center pt-16" style="background-image: url('https://images.unsplash.com/photo-1598977127968-6d6e3d3b2e0a?q=80&w=1600');">
+  <div class="absolute inset-0 bg-black/60"></div>
+  <div class="relative z-10 max-w-4xl fade">
+    <div class="flex justify-center mb-6">
+      <img id="heroLogo" src="https://i.postimg.cc/KYBNS9FX/Gemini-Generated-Image-zigf21zigf21zigf.png" alt="Mbale Investments Logo" class="w-32 h-32 rounded-full border-4 border-red-500 object-cover">
+    </div>
+    <h1 class="text-4xl md:text-7xl font-black text-red-500">
+      Mbale Investments<br/>Grain Millers Ltd
+    </h1>
+    <p class="text-gray-200 mt-4 text-lg">
+      Premium Maize Flour Production in Uganda
+    </p>
+    <div class="mt-6 flex gap-4 justify-center flex-wrap">
+      <a href="#products" class="bg-red-600 px-6 py-3 rounded-xl font-bold hover:bg-red-700 transition">
+        View Products
+      </a>
+      <a href="#outlets" class="border px-6 py-3 rounded-xl hover:bg-white/10 transition">
+        Our Outlets
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 md:px-20 bg-slate-900 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6">About Us</h2>
+    <p class="text-gray-300 max-w-3xl mb-6">
+      We produce high-quality maize flour (10kg, 25kg, 50kg) for households, shops and wholesalers across Uganda.
+      With years of experience in grain milling, we ensure the highest standards of quality and hygiene in all our products.
+      We have multiple outlets across Eastern Uganda to serve you better.
+    </p>
+    <div class="grid md:grid-cols-3 gap-6 mt-8">
+      <div class="bg-slate-800 p-4 rounded-lg text-center">
+        <div class="text-3xl mb-2">⭐</div>
+        <p class="font-bold">Quality Guaranteed</p>
+      </div>
+      <div class="bg-slate-800 p-4 rounded-lg text-center">
+        <div class="text-3xl mb-2">🚚</div>
+        <p class="font-bold">Free Delivery</p>
+      </div>
+      <div class="bg-slate-800 p-4 rounded-lg text-center">
+        <div class="text-3xl mb-2">✅</div>
+        <p class="font-bold">Certified Products</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="py-20 px-6 md:px-20 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10">Our Products</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <div class="bg-slate-900 p-6 rounded-xl hover:transform hover:scale-105 transition">
+        <img src="10.jpeg" 
+             class="rounded-lg mb-4 h-48 w-full object-cover"
+             alt="10kg Maize Flour"
+             loading="lazy"/>
+        <h3 class="text-red-400 text-xl font-bold">10kg Flour</h3>
+        <p class="text-2xl font-bold mt-2">UGX 25,000</p>
+        <p class="text-gray-400 text-sm mt-2">Perfect for households</p>
+        <button class="mt-4 bg-red-600 px-4 py-2 rounded-lg w-full hover:bg-red-700 transition add-to-cart" data-product="10kg Flour" data-price="25000">
+          Add to Cart 🛒
+        </button>
+      </div>
+      
+      <div class="bg-slate-900 p-6 rounded-xl hover:transform hover:scale-105 transition">
+        <img src="25.png" 
+             class="rounded-lg mb-4 h-48 w-full object-cover"
+             alt="25kg Maize Flour"
+             loading="lazy"/>
+        <h3 class="text-red-400 text-xl font-bold">25kg Flour</h3>
+        <p class="text-2xl font-bold mt-2">UGX 60,000</p>
+        <p class="text-gray-400 text-sm mt-2">Best for small businesses</p>
+        <button class="mt-4 bg-red-600 px-4 py-2 rounded-lg w-full hover:bg-red-700 transition add-to-cart" data-product="25kg Flour" data-price="60000">
+          Add to Cart 🛒
+        </button>
+      </div>
+      
+      <div class="bg-slate-900 p-6 rounded-xl hover:transform hover:scale-105 transition">
+        <img src="50.png" 
+             class="rounded-lg mb-4 h-48 w-full object-cover"
+             alt="50kg Maize Flour"
+             loading="lazy"/>
+        <h3 class="text-red-400 text-xl font-bold">50kg Flour</h3>
+        <p class="text-2xl font-bold mt-2">UGX 120,000</p>
+        <p class="text-gray-400 text-sm mt-2">Wholesale bulk price</p>
+        <button class="mt-4 bg-red-600 px-4 py-2 rounded-lg w-full hover:bg-red-700 transition add-to-cart" data-product="50kg Flour" data-price="120000">
+          Add to Cart 🛒
+        </button>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- OUTLETS SECTION -->
+<section id="outlets" class="py-20 px-6 md:px-20 bg-slate-900 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10">Our Outlets</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- Jinja Taxi Park Outlet -->
+      <div class="outlet-card bg-slate-800 p-6 rounded-xl">
+        <div class="text-5xl mb-4">📍</div>
+        <h3 class="text-red-400 text-xl font-bold mb-2">Jinja Taxi Park Outlet</h3>
+        <p class="text-gray-300">Jinja Taxi Park, Main Stage</p>
+        <p class="text-gray-400 text-sm mt-2">Jinja City, Uganda</p>
+        <a href="https://wa.me/256750710165?text=Hello%2C%20I%27m%20interested%20in%20products%20at%20your%20Jinja%20Taxi%20Park%20outlet" class="inline-block mt-4 text-green-400 hover:text-green-300">📞 Contact Outlet →</a>
+      </div>
+      
+      <!-- Jinja Buwenge Outlet -->
+      <div class="outlet-card bg-slate-800 p-6 rounded-xl">
+        <div class="text-5xl mb-4">📍</div>
+        <h3 class="text-red-400 text-xl font-bold mb-2">Jinja Buwenge Outlet</h3>
+        <p class="text-gray-300">Buwenge Town Center</p>
+        <p class="text-gray-400 text-sm mt-2">Jinja District, Uganda</p>
+        <a href="https://wa.me/256750710165?text=Hello%2C%20I%27m%20interested%20in%20products%20at%20your%20Jinja%20Buwenge%20outlet" class="inline-block mt-4 text-green-400 hover:text-green-300">📞 Contact Outlet →</a>
+      </div>
+      
+      <!-- Iganga Outlet -->
+      <div class="outlet-card bg-slate-800 p-6 rounded-xl">
+        <div class="text-5xl mb-4">📍</div>
+        <h3 class="text-red-400 text-xl font-bold mb-2">Iganga Outlet</h3>
+        <p class="text-gray-300">Iganga Main Market</p>
+        <p class="text-gray-400 text-sm mt-2">Iganga Town, Uganda</p>
+        <a href="https://wa.me/256750710165?text=Hello%2C%20I%27m%20interested%20in%20products%20at%20your%20Iganga%20outlet" class="inline-block mt-4 text-green-400 hover:text-green-300">📞 Contact Outlet →</a>
+      </div>
+      
+      <!-- Kamuli Taxi Park Outlet -->
+      <div class="outlet-card bg-slate-800 p-6 rounded-xl">
+        <div class="text-5xl mb-4">📍</div>
+        <h3 class="text-red-400 text-xl font-bold mb-2">Kamuli Taxi Park Outlet</h3>
+        <p class="text-gray-300">Kamuli Taxi Park</p>
+        <p class="text-gray-400 text-sm mt-2">Kamuli Town, Uganda</p>
+        <a href="https://wa.me/256750710165?text=Hello%2C%20I%27m%20interested%20in%20products%20at%20your%20Kamuli%20Taxi%20Park%20outlet" class="inline-block mt-4 text-green-400 hover:text-green-300">📞 Contact Outlet →</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 px-6 md:px-20 bg-slate-950 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10">What Our Customers Say</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <p class="text-4xl mb-2">⭐⭐⭐⭐⭐</p>
+        <p class="italic">“Very clean flour, my family loves it!”</p>
+        <p class="mt-3 font-bold text-red-400">- Sarah, Kampala</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <p class="text-4xl mb-2">⭐⭐⭐⭐⭐</p>
+        <p class="italic">“Fast delivery service, very reliable supplier”</p>
+        <p class="mt-3 font-bold text-red-400">- John, Jinja</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl">
+        <p class="text-4xl mb-2">⭐⭐⭐⭐⭐</p>
+        <p class="italic">“Trusted supplier for my bakery business”</p>
+        <p class="mt-3 font-bold text-red-400">- Mary, Iganga</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-20 px-6 md:px-20 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10">Our Gallery</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="download (5).jpeg" 
+           alt="Fresh maize grain"
+           loading="lazy"/>
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="download (6).jpeg" 
+           alt="Flour milling process"
+           loading="lazy"/>
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="Fast delivery truck icon vector_.jpeg" 
+           alt="Grain storage facility"
+           loading="lazy"/>
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="Grain dehulling peeling machine (2).jpeg" 
+           alt="Packaging process"
+           loading="lazy"/>
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="finished flour produts.png" 
+           alt="Finished flour products"
+           loading="lazy"/>
+      <img class="rounded-xl h-64 w-full object-cover hover:scale-105 transition" 
+           src="Kenya maize flour milling machines,maize posho mill Uganda office,running Zambia maize milling plant,Buy Maize mill from Hongdefa (1).jpeg" 
+           alt="Maize farm"
+           loading="lazy"/>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENTS with Mobile Money Button -->
+<section class="py-20 px-6 md:px-20 bg-slate-900 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10">Payment Methods</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <button onclick="openMobileMoney('MTN')" class="bg-slate-800 p-4 rounded-xl text-center hover:bg-slate-700 transition cursor-pointer">📱 MTN Mobile Money</button>
+      <button onclick="openMobileMoney('Airtel')" class="bg-slate-800 p-4 rounded-xl text-center hover:bg-slate-700 transition cursor-pointer">📱 Airtel Money</button>
+      <div class="bg-slate-800 p-4 rounded-xl text-center">🏦 Bank Transfer</div>
+      <div class="bg-slate-800 p-4 rounded-xl text-center">💳 Card Payments</div>
+      <div class="bg-slate-800 p-4 rounded-xl text-center">🚚 Cash on Delivery</div>
+      <div class="bg-slate-800 p-4 rounded-xl text-center">🌐 Online Payments</div>
+    </div>
+  </div>
+</section>
+
+<!-- Mobile Money Modal -->
+<div id="mobileMoneyModal" class="modal">
+  <div class="modal-content">
+    <h3 class="text-2xl font-bold mb-4">Pay with <span id="modalProvider">MTN</span> Mobile Money</h3>
+    <p class="text-gray-300 mb-4">Send payment to:</p>
+    <div class="bg-green-600 p-4 rounded-lg text-center mb-4">
+      <p class="text-2xl font-bold">0750710165</p>
+      <p class="text-sm">Mobile Money Number</p>
+    </div>
+    <p class="text-gray-300 mb-4">After payment, click below to confirm your order:</p>
+    <button onclick="confirmMobileMoneyPayment()" class="bg-green-600 w-full py-3 rounded-lg font-bold hover:bg-green-700 transition">
+      I Have Sent Payment ✅
+    </button>
+    <button onclick="closeMobileMoneyModal()" class="mt-3 text-gray-400 w-full py-2">Cancel</button>
+  </div>
+</div>
+
+<!-- SHOPPING CART SIDEBAR -->
+<div id="cartSidebar" class="fixed top-0 right-0 h-full w-96 bg-slate-900 shadow-xl z-50 transform translate-x-full transition p-6 overflow-y-auto">
+  <div class="flex justify-between items-center mb-6">
+    <h3 class="text-2xl font-bold">Your Cart 🛒</h3>
+    <button id="closeCart" class="text-3xl">&times;</button>
+  </div>
+  <div id="cartItems" class="space-y-4">
+    <p class="text-gray-400">Your cart is empty</p>
+  </div>
+  <div class="mt-6 pt-6 border-t border-white/10">
+    <p class="text-xl font-bold">Total: UGX <span id="cartTotal">0</span></p>
+    <button id="checkoutBtn" class="w-full mt-4 bg-red-600 py-3 rounded-lg font-bold hover:bg-red-700 transition">
+      Checkout via WhatsApp
+    </button>
+    <button id="mobileMoneyCheckoutBtn" class="w-full mt-3 bg-green-600 py-3 rounded-lg font-bold hover:bg-green-700 transition">
+      Pay with Mobile Money 💳
+    </button>
+  </div>
+</div>
+
+<!-- CART BUTTON -->
+<button id="cartBtn" class="fixed bottom-24 right-6 bg-red-600 p-3 rounded-full text-xl shadow-lg hover:bg-red-700 transition z-40">
+  🛒 <span id="cartCount" class="absolute -top-2 -right-2 bg-yellow-500 text-black rounded-full w-5 h-5 text-xs flex items-center justify-center">0</span>
+</button>
+
+<!-- CONTACT + FORM -->
+<section id="contact" class="py-20 px-6 md:px-20 bg-slate-950 fade">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <p class="mb-3">📍 Kawempe, Kampala, Uganda</p>
+        <p class="mb-3">📞 0772922273 / 0750710165</p>
+        <p class="mb-3">✉ mbalegrain1@gmail.com</p>
+        <p class="mb-3">🕒 Mon-Sat: 8am - 6pm</p>
+        <div class="mt-6 p-4 bg-slate-800 rounded-lg">
+          <p class="font-bold text-red-400 mb-2">Quick Outlet Contacts:</p>
+          <p class="text-sm">📍 Jinja Taxi Park: 0750710165</p>
+          <p class="text-sm">📍 Jinja Buwenge: 0750710165</p>
+          <p class="text-sm">📍 Iganga: 0750710165</p>
+          <p class="text-sm">📍 Kamuli Taxi Park: 0750710165</p>
+        </div>
+      </div>
+      
+      <!-- Contact Form -->
+      <div>
+        <form id="contactForm" class="space-y-4">
+          <input type="text" id="formName" placeholder="Your Name" required 
+                 class="w-full p-3 rounded bg-slate-800 border border-white/10 focus:border-red-500 outline-none"/>
+          <input type="email" id="formEmail" placeholder="Your Email" required
+                 class="w-full p-3 rounded bg-slate-800 border border-white/10 focus:border-red-500 outline-none"/>
+          <input type="tel" id="formPhone" placeholder="Your Phone Number"
+                 class="w-full p-3 rounded bg-slate-800 border border-white/10 focus:border-red-500 outline-none"/>
+          <select id="formOutlet" class="w-full p-3 rounded bg-slate-800 border border-white/10 focus:border-red-500 outline-none">
+            <option value="">Select Nearest Outlet (Optional)</option>
+            <option value="Jinja Taxi Park">Jinja Taxi Park</option>
+            <option value="Jinja Buwenge">Jinja Buwenge</option>
+            <option value="Iganga">Iganga</option>
+            <option value="Kamuli Taxi Park">Kamuli Taxi Park</option>
+          </select>
+          <textarea id="formMessage" placeholder="Your Message" required rows="4"
+                    class="w-full p-3 rounded bg-slate-800 border border-white/10 focus:border-red-500 outline-none"></textarea>
+          <button type="submit" class="bg-red-600 px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition w-full">
+            Send Message ✉
+          </button>
+          <div id="formMessageStatus" class="text-sm"></div>
+        </form>
+      </div>
+    </div>
+    
+    <iframe class="w-full h-64 mt-8 rounded-xl"
+      src="https://maps.google.com/maps?q=Kawempe%20Kampala&output=embed"
+      title="Our Location Map"
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-10 text-gray-500 border-t border-white/10">
+  <p>© 2026 Mbale Investments Grain Millers Ltd. All rights reserved.</p>
+  <p class="text-sm mt-2">Premium Quality Maize Flour | Made in Uganda 🇺🇬</p>
+  <p class="text-xs mt-4 text-gray-600">Made suraq @ 0750710165</p>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/256750710165?text=Hello%2C%20I%27m%20interested%20in%20your%20maize%20flour%20products.%20Please%20send%20me%20more%20information."
+   class="fixed bottom-6 right-6 bg-green-500 p-4 rounded-full text-2xl shadow-lg hover:bg-green-600 transition z-40"
+   target="_blank">
+  💬
+</a>
+
+<script>
+  // YOUR WHATSAPP NUMBER
+  const WHATSAPP_NUMBER = "256750710165";
+  const MOBILE_MONEY_NUMBER = "0750710165";
+
+  // HERO BACKGROUND with Maize Plantation
+  const hero = document.getElementById("home");
+  const maizePlantationImages = [
+    "https://images.unsplash.com/photo-1598977127968-6d6e3d3b2e0a?q=80&w=1600",
+    "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600",
+    "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?q=80&w=1600",
+    "https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1600"
+  ];
+
+  let i = 0;
+  function slide() {
+    hero.style.backgroundImage = `url(${maizePlantationImages[i]})`;
+    hero.style.backgroundSize = "cover";
+    hero.style.backgroundPosition = "center";
+    i = (i + 1) % maizePlantationImages.length;
+  }
+  slide();
+  setInterval(slide, 4000);
+
+  // SCROLL ANIMATION
+  const elements = document.querySelectorAll(".fade");
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add("show");
+    });
+  }, { threshold: 0.1 });
+  elements.forEach(el => observer.observe(el));
+
+  // MOBILE MENU
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+  }
+
+  // SHOPPING CART SYSTEM
+  let cart = [];
+  
+  function updateCart() {
+    const cartItems = document.getElementById("cartItems");
+    const cartTotal = document.getElementById("cartTotal");
+    const cartCount = document.getElementById("cartCount");
+    
+    if (cart.length === 0) {
+      cartItems.innerHTML = '<p class="text-gray-400">Your cart is empty</p>';
+      cartTotal.textContent = "0";
+      cartCount.textContent = "0";
+      return;
+    }
+    
+    let total = 0;
+    let itemCount = 0;
+    cartItems.innerHTML = "";
+    
+    cart.forEach((item, index) => {
+      total += item.price * item.quantity;
+      itemCount += item.quantity;
+      
+      const itemDiv = document.createElement("div");
+      itemDiv.className = "border-b border-white/10 pb-3";
+      itemDiv.innerHTML = `
+        <div class="flex justify-between">
+          <div>
+            <p class="font-bold">${item.name}</p>
+            <p class="text-sm">UGX ${item.price.toLocaleString()} x ${item.quantity}</p>
+          </div>
+          <div>
+            <button class="text-red-400 mr-2 remove-item" data-index="${index}">−</button>
+            <span>${item.quantity}</span>
+            <button class="text-green-400 ml-2 add-item" data-index="${index}">+</button>
+          </div>
+        </div>
+      `;
+      cartItems.appendChild(itemDiv);
+    });
+    
+    cartTotal.textContent = total.toLocaleString();
+    cartCount.textContent = itemCount;
+    
+    document.querySelectorAll(".remove-item").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const idx = parseInt(btn.dataset.index);
+        if (cart[idx].quantity > 1) {
+          cart[idx].quantity--;
+        } else {
+          cart.splice(idx, 1);
+        }
+        updateCart();
+        saveCart();
+      });
+    });
+    
+    document.querySelectorAll(".add-item").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        const idx = parseInt(btn.dataset.index);
+        cart[idx].quantity++;
+        updateCart();
+        saveCart();
+      });
+    });
+  }
+  
+  function saveCart() {
+    localStorage.setItem("maizeCart", JSON.stringify(cart));
+  }
+  
+  function loadCart() {
+    const saved = localStorage.getItem("maizeCart");
+    if (saved) {
+      cart = JSON.parse(saved);
+      updateCart();
+    }
+  }
+  
+  // Add to cart buttons
+  document.querySelectorAll(".add-to-cart").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const product = btn.dataset.product;
+      const price = parseInt(btn.dataset.price);
+      
+      const existing = cart.find(item => item.name === product);
+      if (existing) {
+        existing.quantity++;
+      } else {
+        cart.push({ name: product, price: price, quantity: 1 });
+      }
+      
+      updateCart();
+      saveCart();
+      
+      const notification = document.createElement("div");
+      notification.className = "fixed top-20 right-6 bg-green-500 text-white px-4 py-2 rounded-lg z-50";
+      notification.textContent = `✓ Added ${product} to cart`;
+      document.body.appendChild(notification);
+      setTimeout(() => notification.remove(), 2000);
+      
+      document.getElementById("cartSidebar").classList.remove("translate-x-full");
+    });
+  });
+  
+  // Cart sidebar controls
+  const cartBtn = document.getElementById("cartBtn");
+  const cartSidebar = document.getElementById("cartSidebar");
+  const closeCart = document.getElementById("closeCart");
+  
+  if (cartBtn && cartSidebar && closeCart) {
+    cartBtn.addEventListener("click", () => {
+      cartSidebar.classList.remove("translate-x-full");
+    });
+    
+    closeCart.addEventListener("click", () => {
+      cartSidebar.classList.add("translate-x-full");
+    });
+  }
+  
+  // CHECKOUT via WhatsApp
+  const checkoutBtn = document.getElementById("checkoutBtn");
+  if (checkoutBtn) {
+    checkoutBtn.addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+      
+      const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+      let message = `Hello, I'd like to place an order from Mbale Investments Grain Millers Ltd:%0A%0A`;
+      cart.forEach(item => {
+        message += `- ${item.name}: ${item.quantity} bag(s) = UGX ${(item.price * item.quantity).toLocaleString()}%0A`;
+      });
+      message += `%0A*Total: UGX ${total.toLocaleString()}*%0A%0A`;
+      message += `Name: %0APhone: %0ADelivery Location: %0A%0APlease confirm my order.`;
+      
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+    });
+  }
+  
+  // MOBILE MONEY FUNCTIONS
+  let currentProvider = "MTN";
+  
+  function openMobileMoney(provider) {
+    if (cart.length === 0) {
+      alert("Please add items to your cart first!");
+      return;
+    }
+    currentProvider = provider;
+    document.getElementById("modalProvider").textContent = provider;
+    document.getElementById("mobileMoneyModal").classList.add("active");
+  }
+  
+  function closeMobileMoneyModal() {
+    document.getElementById("mobileMoneyModal").classList.remove("active");
+  }
+  
+  function confirmMobileMoneyPayment() {
+    const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+    
+    let orderDetails = `*NEW ORDER - Mbale Investments Grain Millers Ltd*%0A%0A`;
+    orderDetails += `*Payment Pending Confirmation*%0A%0A`;
+    cart.forEach(item => {
+      orderDetails += `- ${item.name}: ${item.quantity} bag(s) = UGX ${(item.price * item.quantity).toLocaleString()}%0A`;
+    });
+    orderDetails += `%0A*Total: UGX ${total.toLocaleString()}*%0A`;
+    orderDetails += `Payment Method: ${currentProvider} Mobile Money%0A`;
+    orderDetails += `Customer Number: [PLEASE PROVIDE]%0A%0A`;
+    orderDetails += `Customer Name: %0ADelivery Location: %0A%0A`;
+    orderDetails += `Please verify payment of UGX ${total.toLocaleString()} was sent to ${MOBILE_MONEY_NUMBER}`;
+    
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${orderDetails}`, "_blank");
+    
+    closeMobileMoneyModal();
+    
+    if (confirm("Order sent to WhatsApp! Clear your cart?")) {
+      cart = [];
+      updateCart();
+      saveCart();
+    }
+  }
+  
+  const mobileMoneyCheckoutBtn = document.getElementById("mobileMoneyCheckoutBtn");
+  if (mobileMoneyCheckoutBtn) {
+    mobileMoneyCheckoutBtn.addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+      openMobileMoney("MTN");
+    });
+  }
+  
+  // CONTACT FORM SUBMISSION
+  const contactForm = document.getElementById("contactForm");
+  if (contactForm) {
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      
+      const name = document.getElementById("formName").value;
+      const email = document.getElementById("formEmail").value;
+      const phone = document.getElementById("formPhone").value;
+      const outlet = document.getElementById("formOutlet").value;
+      const message = document.getElementById("formMessage").value;
+      
+      const statusDiv = document.getElementById("formMessageStatus");
+      statusDiv.innerHTML = '<div class="loader mx-auto"></div>';
+      
+      setTimeout(() => {
+        let whatsappMessage = `*NEW CONTACT FORM MESSAGE - Mbale Investments Grain Millers Ltd*%0A%0A`;
+        whatsappMessage += `*Name:* ${name}%0A`;
+        whatsappMessage += `*Email:* ${email}%0A`;
+        whatsappMessage += `*Phone:* ${phone}%0A`;
+        if (outlet) whatsappMessage += `*Nearest Outlet:* ${outlet}%0A`;
+        whatsappMessage += `*Message:* ${message}`;
+        
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`, "_blank");
+        
+        statusDiv.innerHTML = '<p class="text-green-400">✓ Message sent! We\'ll contact you shortly.</p>';
+        contactForm.reset();
+        
+        setTimeout(() => {
+          statusDiv.innerHTML = "";
+        }, 5000);
+      }, 1000);
+    });
+  }
+  
+  // Load cart from localStorage
+  loadCart();
+</script>
+
+</body>
+</html>
